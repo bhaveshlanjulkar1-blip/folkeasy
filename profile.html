@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Profile - Folk Easy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec6d13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221810",
+          },
+          fontFamily: {
+            "display": ["Newsreader"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-stone-800 dark:text-stone-300">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-primary/20 dark:border-primary/30">
+<div class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<img src="C:\gen ai\Folkeasy logo - Copy.png"width="200">
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-stone-700 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors" href="home.html">Home</a>
+<a class="text-stone-700 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors" href="categorie.html">Categories</a>
+<a class="text-stone-700 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors" href="product page.html">Products</a>
+<a class="text-stone-700 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors" href="search artisians.html">Artisans</a>
+<a class="text-stone-700 dark:text-stone-300 hover:text-primary dark:hover:text-primary transition-colors" href="about us.html">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="add to cart.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+     <path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+   </svg>
+</a>
+<a href="profile.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+     <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+   </svg>
+</a>
+</div>
+</header>
+<main class="container mx-auto px-6 py-12 flex-grow">
+<div class="max-w-4xl mx-auto">
+<div class="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-12 text-center md:text-left p-6 bg-background-light dark:bg-background-dark rounded-xl shadow-lg shadow-primary/5">
+<div class="flex-shrink-0">
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-cover bg-center ring-4 ring-primary/30" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpb2uWYnrJ3PLfwcsTU1L7MwIQ0See5x7U_slSk2zr2H5NTsCiv9DyVnNDSeH7FSknptUChEnu3tkTXnREJ5zBCat2niU8x-TcWkRS_rtLRIpkZhFAMQvG-_uP5QErZdcYfXP9dzpkSMZ7qJC3GEUTAxvS_7ceghhvry3n5La8brW__AnlY-AnHdTBqJwB7-nCSOvSZcJjbvRTRUy-hng_LGMjD1cNZn5aYgIxgiI_K0jw69xEEtgp4GcG3HpTuyKu0gajTyQ1rI0");'></div>
+</div>
+<div class="flex flex-col items-center md:items-start gap-4">
+<div>
+<h2 class="text-3xl md:text-4xl font-bold text-stone-900 dark:text-stone-100">Aisha Sharma</h2>
+<p class="text-lg text-stone-600 dark:text-stone-400">Artisan from Jaipur, India</p>
+<p class="text-sm text-stone-500 dark:text-stone-500">Joined 2021</p>
+</div>
+<button onclick="window.location.href='list item.html'" 
+   class="bg-primary text-white font-bold py-3 px-8 rounded-lg shadow-md hover:bg-opacity-90 transition-all transform hover:scale-105 flex items-center gap-2">
+   <span class="material-symbols-outlined">add_circle</span>
+   <span>Introduce a New Product</span>
+</button>
+
+</div>
+</div>
+<div class="mt-12">
+<div class="border-b border-primary/20 dark:border-primary/30 flex justify-center space-x-8">
+<a class="py-3 px-4 text-stone-500 dark:text-stone-400 hover:text-primary dark:hover:text-primary transition-colors font-semibold" href="#">About</a>
+<a class="py-3 px-4 text-primary border-b-2 border-primary font-semibold" href="#">Products</a>
+</div>
+</div>
+<div class="py-12" id="products">
+<h3 class="text-2xl font-bold text-stone-900 dark:text-stone-100 mb-6 px-4">Products</h3>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAT_BLy8jX0WLeO6KKzQiqr4KvleFH5fiboQYQqQH5NPIbBeAZiHhDH7L9SfbxCXpR8Xt-58nwyBf9d208fktfzLPBoMgcOGs84kpPIERh6Pu2OgKZbUnk3XfLpqLYah0DnJwXNtSxKltJGgNYft00rRRWFQiPU5zQpdIkjIQMhGASXPYWR2dq6URolVstWKMyk65y5bLVPCs48dYlqFEpp8hF9d1ISiJmDCEOmSEjxlhKTGvizG0U-M__NvfjtYl9uHmUQYQKxXT4");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Handcrafted Silk Scarves</p>
+</div>
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDh7eslZ3bITVp59CZCe9X3jD3Zgm8_I1iNTslBmLOKDqPq8X4XS_g8Dh4emM_cI3EuGOaa-dW3x__iJNXz2XfuLxe2gixo-ZeU4tehW-7NSszbzeScT1GaW0PA-Siu1gyhi1LCFrWHh1KBpwnf5iNEPvl4wiAlkZCyWLXqBX2OlvFGuRjxjLEcvmbbflMIiu6NHMfh223g0FHN_NxkLLkdThG6j_kwvRWZW09-8UcTV3ebhQ79zeojZ7d_lIAy4M2Dbip2f5Yv4es");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Embroidered Cushion Covers</p>
+</div>
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWtjzVkZ_G1HkVbIN_f9oem54iBfZbqE8zrKndEEmzKqqIdP-gJQT87OnO0LF8-eJyWXLM-qDr6QvWLKTerSFdLHwylq8DhtNeIJH5mF0DhvDBi2xx0trmG6CVDN5eccsE8kpnAdXx_-0agZPfjzPL6yAAl4fjhrAJQ0xGwW5NG0XPYW3WcOCrQvyxGGlBpHKG9DOuO2WdteKGjF3a1JeSima7iMBgbVI0bvaz0S4V9ESI07fM2tBkQgOEzSl7YXOceZGmj06vy8w");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Block-Printed Table Runners</p>
+</div>
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDuwAt35boununbFPub3FaKM_ywFfZMmwyrWLK-YFaSPNKDKw8kRa9XCSqHcKDKPFTMxNfidBWu5xlH7a9qb9ipbGtpSWtrto3wcZxYGDnLMrlQinaXLvHX7pDD5s6tm_EjHxpSCpOpGV8gFVpfmf_fbupO7E82Dp98F_X9heYIlB6iaccg1DGn6HEgk4ZO2yeavcZzAleRWdxzGGld5bbgWYJj6imqejtgM1x5bg3DsEgyT71e-40J09lHVfgcn8dLa0GfyFBNcmo");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Traditional Pottery Set</p>
+</div>
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaaHz7rsuayOTDSeX0_Dq8SGTM5ZqwL0uHHU3WQ2TocMMx0FePrYjO3KbTZHh6UpSPr3vgt-L6uBy1BsJFx0iyCvvhUvbGafM5Ay1Qibt5FxmW-mL6SovPkdBg4CsgNnM17PNg6E-vLTJ-ZL1SIjJ242tVqz9axgHQZ9m1XPwQ1EA9mxfm_Tv-alcuIuwtwA0q7_hzmXLTqddyTs-r5QbJp2mnBa6OIwZHTJFfgqOm9bvDVaBgVMfNYyqcmI7flP2P9VkSObATSI0");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Beaded Jewelry Collection</p>
+</div>
+<div class="group">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden shadow-md group-hover:shadow-xl transition-shadow duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1KEN3AM5vKfXcKKFqyLid7Wqx_deH2dogzp7juIsA8qgS1VB2gNiTdCeXf3BR4afLXcBs0bzqKK01ia-uxpFQgng2uCFMw8u5Zos1DjptKuoLcE3GhzISc0OK5l32lxhJE3tK77qkn5wm0puj6zt_4qJ4lzh05xBbOPV0_RG4d73id_3MSmsnNRSGMSqpB4r0ycJue4ZuOg94kCuNVd9OgICkB_GTZgra4vfP218-4E9REdSoseCm9JDlj1VuolXq3kSUhGgkXmA");'></div>
+<p class="mt-3 text-base font-semibold text-stone-800 dark:text-stone-200">Hand-Painted Wall Art</p>
+</div>
+</div>
+</div>
+<div class="py-12" id="about">
+<h3 class="text-2xl font-bold text-stone-900 dark:text-stone-100 mb-6 px-4">About Aisha</h3>
+<p class="text-lg leading-relaxed text-stone-700 dark:text-stone-300 px-4">
+                Aisha Sharma is a skilled artisan from Jaipur, India, specializing in traditional crafts such as block printing, embroidery, and pottery. With a passion for preserving cultural heritage, Aisha creates unique and high-quality products that reflect the rich artistic traditions of her region. Her work is characterized by intricate designs, vibrant colors, and meticulous attention to detail, making each piece a true work of art.
+            </p>
+</div>
+<div class="py-12" id="contact">
+<h3 class="text-2xl font-bold text-stone-900 dark:text-stone-100 mb-6 px-4">Contact Information</h3>
+<div class="border-t border-primary/20 dark:border-primary/30">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-4 px-4 border-b border-primary/20 dark:border-primary/30">
+<p class="font-semibold text-stone-600 dark:text-stone-400">Email</p>
+<p class="md:col-span-2 text-stone-800 dark:text-stone-200">aisha.sharma@email.com</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-4 px-4 border-b border-primary/20 dark:border-primary/30">
+<p class="font-semibold text-stone-600 dark:text-stone-400">Phone</p>
+<p class="md:col-span-2 text-stone-800 dark:text-stone-200">+91 98765 43210</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-4 px-4">
+<p class="font-semibold text-stone-600 dark:text-stone-400">Address</p>
+<p class="md:col-span-2 text-stone-800 dark:text-stone-200">Jaipur, Rajasthan, India</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

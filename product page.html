@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Folkeasy Marketplace</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#ec6d13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221810",
+          },
+          fontFamily: {
+            display: ["Work Sans"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-black dark:text-white">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 border-b border-background-dark/10 bg-background-light bg-opacity-80 backdrop-blur-sm dark:border-background-light/10 dark:bg-background-dark/80">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-xl font-bold" href="#">
+<img src="C:\gen ai\Folkeasy logo - Copy.png"width="200">
+</a>
+<nav class="hidden md:flex md:gap-8">
+<a class="text-sm font-medium text-black/60 hover:text-primary dark:text-white/60 dark:hover:text-primary" href="home.html">Home</a>
+<a class="text-sm font-medium text-black/60 hover:text-primary dark:text-white/60 dark:hover:text-primary" href="categorie.html">Categories</a>
+<a class="text-sm font-medium text-black/60 hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Products</a>
+<a class="text-sm font-medium text-black/60 hover:text-primary dark:text-white/60 dark:hover:text-primary" href="search artisians.html">Artisans</a>
+<a class="text-sm font-medium text-black/60 hover:text-primary dark:text-white/60 dark:hover:text-primary" href="about us.html">About Us</a>
+</nav>
+</div>
+<div class="flex flex-1 items-center justify-center px-8">
+<div class="w-full max-w-lg">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-black/50 dark:text-white/50">search</span>
+<input class="h-10 w-full rounded-full border-none bg-black/10 pl-10 pr-4 text-sm text-black placeholder:text-black/50 focus:outline-none focus:ring-2 focus:ring-primary dark:bg-white/10 dark:text-white dark:placeholder:text-white/50" placeholder="Search for crafts, artisans, or regions" type="search"/>
+</div>
+</div>
+</div>
+<a href="profile.html" 
+   class="fixed top-3 right-24 inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors shadow-md">
+   <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+     <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+   </svg>
+</a>
+</a>
+<a href="add to cart.html" 
+   class="fixed top-3 right-4 inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors shadow-md">
+   <svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+     <path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+   </svg>
+</a>
+
+
+</div>
+</div>
+</header>
+<main class="mx-auto w-full max-w-7xl flex-grow px-4 sm:px-6 lg:px-8">
+<div class="py-12">
+<div class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+<h1 class="text-3xl font-bold tracking-tight text-black dark:text-white">Discover Handcrafted Treasures</h1>
+</div>
+<div class="mb-12 grid grid-cols-2 gap-6 md:grid-cols-4">
+<a class="group relative block overflow-hidden rounded-lg" href="#">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCg3RaEiGuOh_JoFg9_4kvLMn3OlgXS2UC5rC8Vv0LgBsdluSF4JLT6DJT3cWvkJ7rLGywC7l8SBeNbs5fSpyfSWEoDVWclE54b_mCM2lggJf8skyQBi4rU1G8i5nAPOEEy4w15RoAvD_wmCXaBigNxmuVcI_cFMjOSXf9qjcvpvxcdMGt1i2Vw8sVcIGSN2ycFT2eFZq2HxOCScHKSnKmCYNb5nwkkzWQ3ZjA9sRDJz0TTCMoO_E0QDWsGHsxYtIFnXnam4DTxYlSy');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-bold">Ceramics</h3>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-lg" href="#">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKzKCEJrqzXzbZVMaEQjO471Uou8szra0zQUsb_yVgGfDKqtmfvNS_3G45jq24y_zr_443hoC7lB6RfdB9pd87OaBkS3y59b7zXz39Z43ntwWaWXAe9rELSz9V5WoJxJGGi2SQDkXZdt-3Dc4Gpz_VchFWgvI0KdKEj9OnikczAgZ5csDohZIPy7KXdnEWjzXKHvseW7PbnFBRWzx0ZlNg0p3l7YioMXjowuyF88fFPiDimnsCRL2zmfw8q0_ItwUbYZ6u-T5uzBfv');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-bold">Woven Textiles</h3>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-lg" href="#">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBR6IsjIBKdA317_gVBg_xRCG3Do3Re39p20vDZxrrTintySpC9rvR1OdMRlaRXl5lXv-Gs3SqR_yv-JUX0FRKIGlKB8Z9TWQuvSMLrEF73f4nyM0bWGzwFzJ4Lo-WVoGgwiaxp9RrI35OcgFcGR_3pM83VRY2kiasaKE92_mkFMrfqgpvj0laCpV163jFn_WkFF25wYt8v5hdmDtxagbjmfVv24v06ZoAzKDTOUtyRTwBixeCyvpUlgA9aW9lNVnBLEK7-Jnr5MN2n');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-bold">Wood Art</h3>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-lg" href="#">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjyZw8Hv0RqmHneAzGl1FsBPDPfhbxTFnKSrCH-ACy7FAziunBi0pf5TaslQWpqKCj_NGjqDtfjF_vGHvUMwolQQa-OYHRQDKSovgzJoybJYqVm66eP2CASY1ODK3NPIwbQ9CdUO10xqeV8S95myctGDaT85dSG_ztRsc9l0fPhfbrYLTd0yfp8P5t4X9yidmkZcOfWechqjHLHWOvLDcd6kjBOJ12xrhyCvEPauoOdbFYZU9p07i2vazEoY29oWTuIM5xYVaQkgVL');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-bold">Jewelry</h3>
+</div>
+</a>
+</div>
+<section class="mb-16">
+<h2 class="mb-6 text-2xl font-bold text-black dark:text-white">Featured Crafts</h2>
+<div class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-x-8">
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCg3RaEiGuOh_JoFg9_4kvLMn3OlgXS2UC5rC8Vv0LgBsdluSF4JLT6DJT3cWvkJ7rLGywC7l8SBeNbs5fSpyfSWEoDVWclE54b_mCM2lggJf8skyQBi4rU1G8i5nAPOEEy4w15RoAvD_wmCXaBigNxmuVcI_cFMjOSXf9qjcvpvxcdMGt1i2Vw8sVcIGSN2ycFT2eFZq2HxOCScHKSnKmCYNb5nwkkzWQ3ZjA9sRDJz0TTCMoO_E0QDWsGHsxYtIFnXnam4DTxYlSy");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Hand-Painted Ceramics</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Unique ceramic pieces</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$45.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="add to cart.html">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKzKCEJrqzXzbZVMaEQjO471Uou8szra0zQUsb_yVgGfDKqtmfvNS_3G45jq24y_zr_443hoC7lB6RfdB9pd87OaBkS3y59b7zXz39Z43ntwWaWXAe9rELSz9V5WoJxJGGi2SQDkXZdt-3Dc4Gpz_VchFWgvI0KdKEj9OnikczAgZ5csDohZIPy7KXdnEWjzXKHvseW7PbnFBRWzx0ZlNg0p3l7YioMXjowuyF88fFPiDimnsCRL2zmfw8q0_ItwUbYZ6u-T5uzBfv");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Woven Textiles</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Traditional weaving</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$80.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBR6IsjIBKdA317_gVBg_xRCG3Do3Re39p20vDZxrrTintySpC9rvR1OdMRlaRXl5lXv-Gs3SqR_yv-JUX0FRKIGlKB8Z9TWQuvSMLrEF73f4nyM0bWGzwFzJ4Lo-WVoGgwiaxp9RrI35OcgFcGR_3pM83VRY2kiasaKE92_mkFMrfqgpvj0laCpV163jFn_WkFF25wYt8v5hdmDtxagbjmfVv24v06ZoAzKDTOUtyRTwBixeCyvpUlgA9aW9lNVnBLEK7-Jnr5MN2n");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Sculpted Wood Art</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Intricate wood sculptures</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$150.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjyZw8Hv0RqmHneAzGl1FsBPDPfhbxTFnKSrCH-ACy7FAziunBi0pf5TaslQWpqKCj_NGjqDtfjF_vGHvUMwolQQa-OYHRQDKSovgzJoybJYqVm66eP2CASY1ODK3NPIwbQ9CdUO10xqeV8S95myctGDaT85dSG_ztRsc9l0fPhfbrYLTd0yfp8P5t4X9yidmkZcOfWechqjHLHWOvLDcd6kjBOJ12xrhyCvEPauoOdbFYZU9p07i2vazEoY29oWTuIM5xYVaQkgVL");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Glass Blown Jewelry</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Elegant glass jewelry</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$75.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxRhJHv0GmGD6lMrlKZpak2qVLRJ6vMb0OIrBR4agdpDllsFcB7_CfX4BIozPCllzza_Nnkn03DpFsNsoDU-Ixy66MYnk6tgoLEXyCHraP491im2GeqdedB1pk0uSmLJYnnL710LyRWDMiQOi6ryReIROkn1B6BZL5S3FxkxwF7ksf3qgOKvTCKhooEI9BJiRIZICBXdNPZo27RIH-rGLIrlXLLLk87x1RcquSj6L3AEPYzjYrP4lq8Gg8cdtPDjh4ZCPesqkqBd94");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Pottery</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Functional and decorative pottery</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$35.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCiqtZBaKuVqdUDLzvR2KeZI8MwLWFN3GAaWag7PldSdcUfeOqT7vKU0UZbABSLEwMZ2VfpsnEX17f4phZj1g8Ywf0kb1jNrqxX9Nx9gFOV7eQ2UdFF0aqqC7NOLN77nAWCxmsKMZmLfHs1JAqaDGOzC0lZYQFr2bi2V5YCEihvtRermQY-aPwRhh5xtOHIOailwL9oFBrzKiBJnlGCkIEEGLzNHQcZjKReN1CNxgBzBcUb4DnBvYbzQByYQLvsd-guHsH-6N3hARmk");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Handmade Soaps</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Natural and aromatic soaps</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$15.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJ5Acamvc-9cLtFnMJcRZQwPQbQzvq5xu9aEMRKjqIesfLfcErJAF_eYKyEyxIFQYCSonVom-uu6KvgaWFjNIuNf6u37w7XQ-_6T1hUXtf2oOo573LhhGlULincxYRDiZnUtf5t-a_Dut91mMbYBN1xSCogCayY_gRekWL4MbQpM-LZgsf8Y3QLoQPu8F71ZuDoC_U6_MoT9HuzJ8PESnuEFgNki1nQnHHrFbLa6tG_DN-GOx15EpzoaAhBBUDBf0S_-iF5aaBePYI");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Leather Goods</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Durable leather products</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$120.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<div>
+<a class="group" href="#">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlXL9KcEoAIpNSNpvshz0landgqt491jw0wqquMcwAkkihhFZukGrZTxGNoWK6tezMiWIMUMzm-8qRYZ6JIbK6doOAyNKwIRM3PPTJ4z4fgo4DbmA3LG12BIjt0fErGWdSlqy9NUohflVVQiYCVmYUTGnTZr8d1zCWTsHXnE_kSBE26fTTUz4XXOOxO8yOGu_cM3pBgo2kU_5QdcV1v6LXzCsa9wKfdYnK8C8qmAK37CQjJgFb0LJWBHBPfv90BiCaTu7WHJnlMLVA");'></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Metalwork</h3>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Artistic metal creations</p>
+</a>
+<p class="mt-2 text-lg font-bold text-primary">$200.00</p>
+<div class="mt-4 flex gap-2">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-black/10 px-4 py-3 text-sm font-semibold text-black/80 shadow-sm transition-all hover:bg-black/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-white/10 dark:text-white/80 dark:hover:bg-white/20">
+<span class="material-symbols-outlined text-base">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="mb-6 text-2xl font-bold text-black dark:text-white">Meet Our Artisans</h2>
+<div class="relative">
+<div class="flex gap-8 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<a class="group flex w-40 flex-shrink-0 flex-col items-center text-center" href="#">
+<div class="relative h-32 w-32">
+<div class="h-full w-full rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmEBfawi12tmSBDfY3kyGuAjMn1cPat_ZeLrjWzlOP8FvgDCubIEO9eXAnaxeczJHh7j9UZ2QxWC18A6aVrVxSRhvze2rryoGmzqf_mmvF_6FNlqH9yQHUgPux-zICzLSO3nBFUw8YBNkYeYJITnf2HLXq8VGysaHQXZPLWGKSwnnVaCGJiUfa1Vq6kYjSsu4Ys8W4TO9yk4U76tGIauu1WT9R94pY9SDuftir_IjbhImLX7U6Z68y3zb9U5gdwCRWXsJAW4JTwYDh");'></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Sophia Bennett</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Ceramics</p>
+</a>
+<a class="group flex w-40 flex-shrink-0 flex-col items-center text-center" href="#">
+<div class="relative h-32 w-32">
+<div class="h-full w-full rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLKr2x77W404t7l-sgopOC3fwVUZDPwf3vRFI-AjCDTlWAyunntJiPlRkFDHiQ1dNXeH4MqPPKaRCD38Ay13J3PqDmuTidg9pwTBACz6ojGFAfjUAdhu4CqYVqcIVZCOq2lcR8ZfejOWGNvGXcw2TORN7a7saH6Jonrxfr90bovLOLc6MR_kQPSb64Rr_nGSEDzfN4otqohhTCqNXQvwr94NIe88d2UhBK5TsLcWtK0DfH4de0TSZGHYHa-yq30MI17tA-k_nORuH2");'></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Ethan Carter</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Textiles</p>
+</a>
+<a class="group flex w-40 flex-shrink-0 flex-col items-center text-center" href="#">
+<div class="relative h-32 w-32">
+<div class="h-full w-full rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAz10zknmB9O5U7j6Av7tZsimjjLM2OY3lShu7mjWTQDEYEAUCkhtekXUR9mvopZ0WNkOxB_Bv8l_i7iEJZQO8C0NOUA8aWbIfyChfuL2yWT6Pnn8L108bJ4moalbQtaVeO0gq_V1MLJw1pnXjbHwMqPZJRBZZ7thIqnVYPbO_8CbaupsOiK1YlDN_ol-y1eHdgrKfAveJDKA0yWXrRB3GDKM-Me9yzFNr9JxTEqRCrs1vFUusNoytZ2xFV-QlamTdesOdLHHp0MjMn");'></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Olivia Hayes</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Sculptures</p>
+</a>
+<a class="group flex w-40 flex-shrink-0 flex-col items-center text-center" href="#">
+<div class="relative h-32 w-32">
+<div class="h-full w-full rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBi3dyJeYpWb1AVnH8M1UhrW1CJOAuHJvklakAnPujw8DcURSV1u0DsYKA65tbwm5VNqUbK4zUJrlHFXKU0h1V26TaRgwt8dYG7lyv0tieDX525Rzwb0URCc_5rPpu7AktUeg8B0Q4WHckyuzaicDRTW97hwHn-3QXEpsbhKmchPe4kuqqrBlvsLTIFD-_DFuCfyEhvzLhp7mRzQB5ST-4vc-BfVMMqpq7rlvgu2So1QFpoGA71xWqpjbbMyg_91eoDH6lpEz4bb0zV");'></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Liam Foster</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Jewelry</p>
+</a>
+<a class="group flex w-40 flex-shrink-0 flex-col items-center text-center" href="#">
+<div class="relative h-32 w-32">
+<div class="h-full w-full rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlOUyPOlyr564cvhLtWoiMOXTw0jzcnlPxmGNUosP3rCJ_2GEobGzpqLe2fp2BGBousnTMmKx1YzO-V4fnpo0yV8hMbyMra-QSp3GWNNQ2njA_Icu-jU_WuhwRpby-bViaoQ47T_jFppG1_XI24G4zY81luBMcGqdTX2e2clH7G8Z2SjBYBERvDZI2tv76FtvT2vMnFOWSKbG6xPq_EekPz4NlmUozYn0r8XQxsGnPDvmbMzSkRrcsORkWCBJLyRpdaIxxhbdTOvF5");'></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+</div>
+<h3 class="mt-4 text-base font-semibold text-black dark:text-white">Ava Morgan</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Pottery</p>
+</a>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+
+</body></html>

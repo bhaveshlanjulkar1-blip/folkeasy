@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FolkEasy - Artisan Marketplace</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:wght@400;700&amp;family=Lora:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#D17A22",
+                        "accent": "#E85D04",
+                        "background-light": "#FFF8F0",
+                        "background-dark": "#3A2E25",
+                        "text-light": "#5D4037",
+                        "text-dark": "#EFEBE9",
+                    },
+                    fontFamily: {
+                        "display": ["Tiro Bangla", "serif"],
+                        "body": ["Lora", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-body text-text-light dark:text-text-dark">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between border-b border-orange-200/50 dark:border-amber-900/50 py-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-stone-900 dark:text-white" href="landingpage.html">
+<img src="C:\gen ai\Folkeasy logo - Copy.png"width="200">
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-primary dark:text-amber-200 hover:text-accent transition-colors" href="home.html">Home</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors" href="categorie.html">Categories</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors" href="product page.html">Products</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors" href="search artisians.html">Artisans</a>
+<a class="text-sm font-medium text-text-light dark:text-text-dark hover:text-primary transition-colors" href="about us.html">About Us</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:block">
+<label class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="h-5 w-5 text-gray-500 dark:text-gray-400" fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</span>
+<input class="form-input w-full min-w-40 max-w-64 bg-gray-100 dark:bg-gray-800 border-gray-300 dark:border-gray-700 rounded-full pl-10 pr-4 py-2 text-sm focus:ring-primary focus:border-primary text-text-light dark:text-text-dark placeholder-gray-500 dark:placeholder-gray-400" placeholder="Search" type="search"/>
+</label>
+</div>
+<a href="profile.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+     <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+   </svg>
+</a>
+<a href="add to cart.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+     <path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+   </svg>
+</a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-24">
+<div class="relative rounded-xl overflow-hidden min-h-[480px] flex items-center justify-center p-8 bg-cover bg-center" style='background-image: linear-gradient(to top, rgba(58, 46, 37, 0.8), rgba(255, 248, 240, 0.1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDD1pM1Dg6kA-BnMj-XuGaXK2211fTGaYAeIzwK3YJa0lgLyRKTs0EDRbfLeHY2Okl7kgDI-fHbc-_YoeUAJtQPtIEXoNyWDLwZiQoygA9HwaYFbsvX17jpAIkt1nlEmF8BpUFtKxFonDcb6dqOaDU_YVeCA1b19szGB8oc8LoxsaxFkIjZgMq0Xgh3eJLMtCADN57vBpRvBz3uUltn-TVb84wtW1ZKJcJEROnx72opgGAT-gX8DPLceDdzPIStHm4LtIKkcNdMjnE");'>
+<div class="text-center text-white max-w-2xl">
+<h1 class="text-4xl md:text-6xl font-display font-bold tracking-tight text-amber-50">Heritage in every stage</h1>
+<p class="mt-4 text-lg md:text-xl font-light text-amber-100">Connect with local artisans and find one-of-a-kind handmade items and personalized services.</p>
+<form class="mt-8 flex w-full max-w-lg mx-auto rounded-full bg-background-light/90 dark:bg-background-dark/90 shadow-lg">
+<input class="flex-grow bg-transparent border-none focus:ring-0 pl-6 pr-4 py-4 text-text-light dark:text-text-dark placeholder-amber-700 dark:placeholder-amber-300" placeholder="Search for crafts or services" type="search"/>
+<button class="bg-primary text-white font-bold px-8 rounded-full m-2 hover:bg-accent transition-colors" type="submit">Search</button>
+</form>
+</div>
+</div>
+<section class="mt-16 sm:mt-24">
+<h2 class="text-3xl font-display font-bold tracking-tight text-amber-900 dark:text-amber-100">Explore Categories</h2>
+<div class="mt-6 border-b border-orange-200/80 dark:border-amber-800/80">
+<nav aria-label="Tabs" class="-mb-px flex space-x-8">
+<a class="group inline-flex items-center py-4 px-1 border-b-2 font-medium text-sm border-primary text-primary" href="#">
+                                Pottery
+                            </a>
+<a class="group inline-flex items-center py-4 px-1 border-b-2 font-medium text-sm border-transparent text-text-light dark:text-text-dark hover:text-primary dark:hover:text-amber-200 hover:border-primary/50 dark:hover:border-amber-700" href="#">
+                                Jewelry
+                            </a>
+<a class="group inline-flex items-center py-4 px-1 border-b-2 font-medium text-sm border-transparent text-text-light dark:text-text-dark hover:text-primary dark:hover:text-amber-200 hover:border-primary/50 dark:hover:border-amber-700" href="#">
+                                Woodworking
+                            </a>
+<a class="group inline-flex items-center py-4 px-1 border-b-2 font-medium text-sm border-transparent text-text-light dark:text-text-dark hover:text-primary dark:hover:text-amber-200 hover:border-primary/50 dark:hover:border-amber-700" href="#">
+                                Textiles
+                            </a>
+</nav>
+</div>
+</section>
+<section class="mt-16 sm:mt-24">
+<h2 class="text-3xl font-display font-bold tracking-tight text-amber-900 dark:text-amber-100">Featured Artisans</h2>
+<div class="mt-8 grid grid-cols-1 gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+<a class="group" href="#">
+<div class="w-full aspect-square overflow-hidden rounded-lg bg-orange-100 dark:bg-amber-900 border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Elena Ramirez" class="w-full h-full object-center object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnZgtGHwKwY94AQNLOTFmHcJanct1FgvdncQGtMR_revZIOug1reR_1T6YvMSdjqzHpXVcDEhQ3qAlt7rRXSGxx_VM4OaROiYcinJ7fZfgzAUX5Jem-4_8-B-d0JSRSfoGkBV0bTT0pB-n7seydMmmVjyZRjdyDzwT8xruRM9ka2DebKXUogT6T6dy5K78IQ-gpCVEnaJYr88gs-cXXdibINtH5eXdrNWjG1IEuayMVB8OUXoJjfCUzmxvsQtZ1gF5uUHd76BaRH8"/>
+</div>
+<h3 class="mt-4 text-sm font-bold text-amber-900 dark:text-amber-100">Ananya Sharma</h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">Pottery and ceramics</p>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square overflow-hidden rounded-lg bg-orange-100 dark:bg-amber-900 border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="David Chen" class="w-full h-full object-center object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyIdWvme5TOnAkhVu2FQ4YEI1baYek27vSsr-pULaJn4O534quK96PIqPDZEeDM8oZ9otQmRu6rjwAy_o-tGQNqHPFB9qYiSE6aTZ0w9yRkqLsP_yasFbpwAMEWFRtXP_h-OK-8ftiv_7xG81Wt1JohegJG3ljtPvnabMBJm0BlQVlXtlTN74IFiNFPPddgDtgaJZmdCiJm-avlYM3AvVLRNfvAXzM6VjJztlT3pqiNzwZkScZvaHlTj7nKCPxbL040ZR6n1Bycp0"/>
+</div>
+<h3 class="mt-4 text-sm font-bold text-amber-900 dark:text-amber-100">Rohan Mehra</h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">Custom jewelry design</p>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square overflow-hidden rounded-lg bg-orange-100 dark:bg-amber-900 border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Samuel O'Malley" class="w-full h-full object-center object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYDq3Rqn7E0pc1Ls8Gu3iMFcwYsPe8pifqskQTeTbAPJIObqs9nkPtD1aaf-CTcp82KKsKbNIXZcQKJKMF-n708Wch3BfBEGw7CEOQUP6TtlsfTFg8cfoHXCRFM9m1eU9xQL3_Mn5PONlSNh1pBdeyqRMwCDLFmq03lJFsmjZBz9NiFsrQkRu-x9TwFvKCV6j5fO2fPE4mECwtuF1mQne3S8-Xn3jJ9hS5RHxOHrwPdQvBkDDUDf3ZptaqkqICH6czmz_PRrLe7pk"/>
+</div>
+<h3 class="mt-4 text-sm font-bold text-amber-900 dark:text-amber-100">Vikram Singh</h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">Handcrafted furniture</p>
+</a>
+<a class="group" href="#">
+<div class="w-full aspect-square overflow-hidden rounded-lg bg-orange-100 dark:bg-amber-900 border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Sophia Rossi" class="w-full h-full object-center object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTIRQE32Flw8zgxwIddhU3WaMjJt8rbxurfedg9csikOGvUEpjuJv8p-wWc6rqUHT-RTynCtQjQAqkzqcPdDl_rEA0AW4YTQA09DEOXCCJzhK5ogLu8sN9-wqciRS6rYvXs8UZ70rAO4LLLqa7YdX1bnYr6ykYU4a8e8g97LacYK0SZyqzdyE6eFSW-NrEJpAXmnl-_1ed4eWxuoNFU95GUE2TiHqVgwmBVSKDGoGENu941pwnQ_gD3DY1qMxS-Ajm4Ovt87QfKe0"/>
+</div>
+<h3 class="mt-4 text-sm font-bold text-amber-900 dark:text-amber-100">Priya Das</h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">Bespoke textiles</p>
+</a>
+</div>
+</section>
+<section class="mt-16 sm:mt-24">
+<h2 class="text-3xl font-display font-bold tracking-tight text-amber-900 dark:text-amber-100">Popular Products</h2>
+<div class="mt-8 grid grid-cols-2 gap-y-10 gap-x-6 sm:grid-cols-3 lg:grid-cols-4 xl:gap-x-8">
+<div class="group relative">
+<div class="w-full min-h-80 aspect-w-1 aspect-h-1 overflow-hidden rounded-md bg-orange-100 dark:bg-amber-900 group-hover:opacity-75 lg:h-80 lg:aspect-none border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Hand-painted ceramic mug" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhIzF3qca63nv54be9Xn-wcgcbD5Z_SE76FBQP6MkRFOjGZEDNvRrNZ_2qZPw0AEwNB3DkdJjsZwuZQjrJwU0NtJ2T-kjHGrnlH7HWzI4dIQQ-Lp_xZc2zp2Xr3Z6wWbn6HXCGnmmOdmVP0JkTlens1bXigGbgemZwUhlb_BGE3KWR8ORPsHYjSYf88D5JjTGaENHgSRk2txUFZQBZ54JkMLUhd2782OY86OcIyFE1RYYUlJrDhGhZV1aPhKnQA31N-WgwPbY2FO4"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-amber-800 dark:text-amber-200"><a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Hand-painted ceramic Kulhad</a></h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">By Ananya Sharma</p>
+</div>
+</div>
+</div>
+<div class="group relative">
+<div class="w-full min-h-80 aspect-w-1 aspect-h-1 overflow-hidden rounded-md bg-orange-100 dark:bg-amber-900 group-hover:opacity-75 lg:h-80 lg:aspect-none border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Silver pendant necklace" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtrlG-Dzezq5Z0RL-rWuxnV5xrZM9X51qI40RGXa456N56j4srT1ZM8i8eBohMXgK1la04vl6skMFgTay1SZ9dyl1BkrjnnwDv9ilaCoh9rXxqTsXRS717oBnSLXATWje4fzGmuimSVb0kMlbaxs3w4Lr2BQJFe62wpyuVy3bniAhbmpVb2pcV3YzYG_MywpXS7MNUEZWPX7OdqmLe_LE2UCt7y6K6SEVW98-J4m23D68EmqpHaWQcrPrUUzh5WA0QnOAMg4xs0hw"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-amber-800 dark:text-amber-200"><a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Jhumka Earrings</a></h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">By Rohan Mehra</p>
+</div>
+</div>
+</div>
+<div class="group relative">
+<div class="w-full min-h-80 aspect-w-1 aspect-h-1 overflow-hidden rounded-md bg-orange-100 dark:bg-amber-900 group-hover:opacity-75 lg:h-80 lg:aspect-none border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Wooden cutting board" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT24QhOXq8KvJ9S0Y2RZS7wt8OQBxGFtmP9-iL54LaMNyuCfsI7WA7GXkX-MumyhFTWe-aGGBTbf4iqw6X1JpX_65730LXZ3NB2ShlVoLsttMZAxQ9PXUjS0XgaFRa_th2O9Jds4VfH7OfKzkGdOBGHfraicqx47BM-Z4YXdeAO1q6sEDkWLP3Mm-gcH9D3NaOupN4YUYT2NmKCt-vpkgm67-2xRU28QnmNPIhIMQ7DLjGa3GTOj98po3nL1ALmV0qWtO4hY3tJKQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-amber-800 dark:text-amber-200"><a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Carved Spice Box</a></h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">By Vikram Singh</p>
+</div>
+</div>
+</div>
+<div class="group relative">
+<div class="w-full min-h-80 aspect-w-1 aspect-h-1 overflow-hidden rounded-md bg-orange-100 dark:bg-amber-900 group-hover:opacity-75 lg:h-80 lg:aspect-none border-2 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Cotton scarf" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZw4HBeCmOGJeeDxPR5vfQpNEQMeXiwvDb73yyouFk-PR5BnQhSJpzFpvF4IlK0F_nEf3h70YrRoEdGHJT2-jPUTuXlLGMKuLgyizbVFkZDAZG8FKRcuF5he3hjR7XUyRsnSLHfV2eTP82cdTtH-SQQN3BKWBV3BD6WgmepV3l8CxuYT6ns95zS_kl6OM4HH_IgVk91Vd0r6lwl_rXRnS06ll6IgieginHVUatKYaLcS4Cvo_9tmjEcfaq0F-e3rflvH1-Wd4bU9Y"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-amber-800 dark:text-amber-200"><a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Block-Print Dupatta</a></h3>
+<p class="mt-1 text-sm text-text-light dark:text-text-dark">By Priya Das</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-block bg-primary text-white font-bold py-3 px-8 rounded-full hover:bg-accent transition-colors" href="product page.html">
+                            View All Products
+                        </a>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-orange-200/80 dark:border-amber-900/80">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="flex flex-col items-center gap-8">
+<div class="flex flex-wrap justify-center gap-x-6 gap-y-4">
+<a class="text-sm text-text-light dark:text-text-dark hover:text-primary" href="#">About</a>
+<a class="text-sm text-text-light dark:text-text-dark hover:text-primary" href="#">Contact</a>
+<a class="text-sm text-text-light dark:text-text-dark hover:text-primary" href="#">FAQ</a>
+<a class="text-sm text-text-light dark:text-text-dark hover:text-primary" href="#">Terms of Service</a>
+<a class="text-sm text-text-light dark:text-text-dark hover:text-primary" href="#">Privacy Policy</a>
+</div>
+<div class="flex justify-center space-x-6">
+<a class="text-amber-600 dark:text-amber-400 hover:text-primary" href="#">
+<span class="sr-only">Twitter</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-amber-600 dark:text-amber-400 hover:text-primary" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zM12 8.118c-2.146 0-3.882 1.736-3.882 3.882s1.736 3.882 3.882 3.882 3.882-1.736 3.882-3.882S14.146 8.118 12 8.118zM12 14.155c-1.144 0-2.072-.928-2.072-2.072s.928-2.072 2.072-2.072 2.072.928 2.072 2.072-.928 2.072-2.072 2.072zm4.958-6.417a1.242 1.242 0 110 2.484 1.242 1.242 0 010-2.484z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-amber-600 dark:text-amber-400 hover:text-primary" href="#">
+<span class="sr-only">Facebook</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+<p class="text-sm text-text-light dark:text-text-dark">© 2025 FolkEasy. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

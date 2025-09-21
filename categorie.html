@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Folkeasy - Categories</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec6d13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221810",
+            },
+            fontFamily: {
+              display: ["Work Sans"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-black dark:text-white">
+<div class="flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 border-b border-primary/20 dark:border-primary/30 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-3 text-2xl font-bold text-black dark:text-white" href="#">
+<img src="C:\gen ai\Folkeasy logo - Copy.png"width="200">
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary dark:hover:text-primary transition-colors" href="home.html">Home</a>
+<a class="text-sm font-medium text-primary" href="#">Categories</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary dark:hover:text-primary transition-colors" href="product page.html">Products</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary dark:hover:text-primary transition-colors" href="search artisians.html">Artisans</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary dark:hover:text-primary transition-colors" href="about us.html">About Us</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-black/40 dark:text-white/40">search</span>
+<input class="form-input w-full min-w-[200px] rounded-lg border-primary/30 dark:border-primary/40 bg-background-light dark:bg-background-dark pl-10 focus:ring-primary focus:border-primary text-sm" placeholder="Search crafts..." type="search"/>
+</div>
+<a href="profile.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+     <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+   </svg>
+</a>
+<a href="add to cart.html" 
+   class="inline-flex items-center justify-center h-10 w-10 text-text-light dark:text-text-dark bg-orange-100/50 dark:bg-amber-900/50 hover:bg-orange-200/70 dark:hover:bg-amber-800/70 rounded-full transition-colors">
+   <svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+     <path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+   </svg>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+<h1 class="text-4xl font-bold tracking-tight text-black dark:text-white mb-10">Explore Categories</h1>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Pottery" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAugwvr8J7-u4rzNYqbmf1KCLJKomAOS2rh2sSNu-sIuebDvF7Xe5T2iL3Gy5ujP07eZLJXpjc8E1-c3ZGPmBs22bSWCXiKYoSkecuUYUGXoKsMKgSBnrvJaP-dd8M2eOa8ssKa4soXmIc8v84dHOimBNGf8o60jRL8wgo5xaPcqZk0kH1voQ2up_XpC7NK8aJUgg8RO3Ou6o_huSXYtiGw4z-xT9O337VzvAgGEdQWkeiKxCFCSCuj_sFAsXykFcMesr-HpVFfS-b"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Pottery</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Textiles" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDneETq15hDMdnDvHWDUHocrorZQC8WkOlBSDkx6kX9ekioxGDoTLqLfripjLQysSpyHwY__pESsTptpbga70l-G8sETtc9vTYvfLXia2U3udIkovJ5fanPB-n8P_p0KWr35_0GS4LMozNHj_0WEhdNZBT22OG83-q3XmkVsDfheud5JbSG_2vz-oNd0q0uB3HkF2WsmBHvX74UYdmbLfNnXe7jDnEw0W5Y1Af1Q76jPc_WEpxcQQ-5Kc4uZXZ_EGY6C6nrWH3OSh8T"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Textiles</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Painting" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYu8PGAScSNxXTDM_yFYTc-wUayP5vDm84uERiyzgwTr1Ek3-sVFO-wYcsvOy3PRMZLlQuhqmZr-0-A-paUVYUP4Mlw68NZ5pyfcmrNPd1xDFzIOSqnDWkEP__6ZVxfFpoeJ0KycL3t2V9P_7PR1Vldb-UD4PMcVVmJ8kfMIfs7m-gVswopW1QWi3iIh-6BEgoXn69S2LyNwbJ2Xa6lx5-aSz-g-vsF1QEWhGkwrwhsEUkGSekpAIYoEXdGDTrOT6rYU_U7Volayw1"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Painting</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Jewelry" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHU1Z7kUl7taQyQtfeujgmhyklTDEt4gx1ut-8BcdrRQZ-STpw839losZnDUo9xxE6sUDJa3ixGPkqAep9h0fDYQZksm074fh4xZAFMhXi8Yzl3pPuDCalRLuuM0EVwVOIjzt7HPPGuJ4Cc7E1xrOGIohTYk7D4xJ-YPTFvbgr-p3R5dfeiGMSkcRYJPSeGxgkg4yCSvwVp8l06Exzj2DJ3S5v5eJSeO-pi39mbL4LmLhwIDClOkGhPU84O8tJsCWYWxmel663YpOs"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Jewelry</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Woodwork" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFG1XLHGJuGwwAX63EnDZ9CHsumK7Q9g3xCvgF4TbIJqs_2mnjamqk30OlJm9KnqHuX7kA0IsPy6GZFBmH9bS8lco39F2CrtLF7yEYSK4gwmSTjOU3P2EyNxiayIMikj-HQeyLnvOT_NVXOv2S3jhzPXOE22HqEF5SjnDHpQW2Uk6wJozt-rlyVctKi3boS6cN2A_EyERMTGo8NA1SyhX9mhRE3OUw3C9SqrSPfwp1I24T9OZBl5bkjgChgb24VIlUzYLEGZsUvcF-"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Woodwork</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Sculptures" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-hVoAaVpVtv_xfePRObL9GF-tWzC5nzCsTRQcYp_9XZi1hamQCVxIYrlYkL-lcTskl2lZJXUoIYRm7ZpfRe_O1s03h0F_UCqhnxoXoKNqnuuZI4_BpfAlxf6EtIw4a2xZYbKru7NoTIKXib70gyQZat9fa5jsazVRbWAxuGWDr7bRKyBQ-HVvAFQSn5RKFbfVWQOJLpRZgVmI0o_PeaDuiHJcHKUi43nqOw5se_WwbJlZmTVEaKVfHm3_GJtlmVYOxYcZCOpknlUP"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Sculptures</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Glass Art" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwcJoXTpzrIPY-A_70l9Uokn6w2ALTgnhJ4rwqRvnf3OjP_rp2Evz4F12caasVAqD7kAbKnrukhqpyMtrHtnl8OaUR6AnLAZxPG2EIUPeIbiONr-DjqiGCpxtNaCzPVLPe9xoO1HJh5wqhCVSk-ZFXD8QSyq6qZJgK0KCpD6GJI5-9aIvxzfhC5LyDmI4iwXc8KC3ogq6gp7MwcmGEeWAps6DT8rbfOa2tl2EIVwUkpAMmQIVU1-e_GUkT4zsvTyvXhtizQE0kI4vO"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Glass Art</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Metalwork" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC78pY8ATrnXRaJ_8W8dNArbxV5-QRh_ljzevgtsU5Ulk5VUb11Ciuhc1S3jIUyvPwESYjFS9B_0c1twpocFAIllf6f261h73XVXwmOxVI6I0RjgMhvZHv8mzPNkNVbsgSfr237qBYpC2gGun_tHFGz1wkkIjmcuo4dn3BRjmiq2yliu4RdMQ43MyKWo49pTv4SPP_iKirDefj9PMnpktCmztdWGrCn5tk7MdLJu5QzR4Vwl9Wph_XencvoB46UtHcHTOE4IeZda3Wv"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Metalwork</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Paper Crafts" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDEZMlIpLQqG9zsf-YsC9ME93WV32i8YeqF72LGZIN7r6-ZU97o6e4Y5JkV1xf691Ir5z0X2aw2B2Y8mZ1MyUZUkYBhyyBD5x7wJiOI4h0z1dKReNgIt8M6wA9tcouaIPV-nh_y4rvBxNh1vddBgjRTl9lu3-Q-Q8XOcrsi4LMT5S6-iPG0O1xXGHY4i7JBsXU1GJSVKDCSDb_tEgl6cXtYbpOjmzkrc5kXR9vPzMjT2vtYBxGzeszKbwv-jV1SDbbu_4GGzq4wXzu"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Paper Crafts</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Leather Crafts" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaLQQ7czpK1uYyTHgRD-UEoFH3wulbGCzpf9iPxqmLzwkEpTl9SESJRF8-2VkGqpewCoiV4hoYGBv3TySgknhljtYoAwniNLobEZ30x9UC-fSpp7YEge5VjPeIwjotD6eeHnPfYVhGZ-cRMRzaijxrwkJ0KxhMHHG-e19F35v7nliLXiFD-R-UUqRrAez6IjglBABHgr9wpun7z7CxrbIX844gyEEjye44eIxWZ2LedQCptrgpZd9m_3nuH6FHcG0QsJmHj5Gu62pM"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Leather Crafts</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Basketry" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABCUF9B3n1Tz3O1x2RZFu4fy72ed0-UcbQaSWL23Y8jxi6j8kd8OuGSTm8VlKf1wnJWljPDbCPZ6fRUYa6ft_GkBJFtLju4taXE4jvNZR3rIQBV9L1LOf1Gfge6GERqFtxNR25bHyEAdzV7zv2r4KOFLjFlU-l6HECgL76Jvd6Z2CvKhytUBXGfSPtS-Nzgvz3SqTkHiCNhAe4U4-eR-Gj7SmVap1v9Z1RDD2LQjLkWcVky7va2QmPl-yeGLcJWRmdR5Pqv50NtQG9"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Basketry</h2>
+</a>
+<a class="group block" href="#">
+<div class="overflow-hidden rounded-lg">
+<img alt="Candle Making" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgMcHCuWcu_yIvmTitDISg_v2fNv-sZYI9EIyAqlxMfVhJYPlnbtbbunjfUNBOHmkSQky8OG8iKK9sAqlVkaY8_ijtt1YoDMoa_y5f7aN5rkle5p_GU23wFvPMaGikhKyW8RND3ogA6qZb98u-gCQ4ZMxJxWY2thAZZtTTAWXwPMvll_Xan6xeim4Q38agfnS8E3QNvCGK7hOh7qU30oVuTXvACn-BLjaKL3Ck4RI0uK7bGRzbvCARvYOcuC1hBNcg6fCqEQDzmvnm"/>
+</div>
+<h2 class="mt-4 text-lg font-semibold text-black dark:text-white group-hover:text-primary transition-colors">Candle Making</h2>
+</a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

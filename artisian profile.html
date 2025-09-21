@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Folk Easy - Create Your Artisan Profile</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ec6d13",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221810",
+              "foreground-light": "#1b130d",
+              "foreground-dark": "#f3ece7",
+              "card-light": "#ffffff",
+              "card-dark": "#2a1e14",
+              "border-light": "#e7d9cf",
+              "border-dark": "#4a3c30"
+            },
+            fontFamily: {
+              "display": ["Newsreader", "serif"]
+            },
+            borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-border-light dark:border-border-dark px-4 sm:px-6 lg:px-10 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+</div>
+<img src="C:\gen ai\Folkeasy logo - Copy.png"width="200">
+</div>
+<nav class="hidden md:flex items-center gap-8 text-lg">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#">Categories</a>
+<a class="hover:text-primary transition-colors" href="#">Artisans</a>
+<a class="hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="md:hidden">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-2xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="space-y-12">
+<div class="text-center">
+<h2 class="text-4xl md:text-5xl font-bold tracking-tight">Create Your Artisan Profile</h2>
+<p class="mt-4 text-lg text-foreground-light/80 dark:text-foreground-dark/80">Tell your story and showcase your craft to the world.</p>
+</div>
+<form class="space-y-8">
+<div class="space-y-2">
+<label class="text-lg font-medium" for="artisan-name">Artisan Name</label>
+<input class="form-input w-full bg-card-light dark:bg-card-dark border-border-light dark:border-border-dark rounded p-4 placeholder:text-foreground-light/50 dark:placeholder:text-foreground-dark/50 focus:ring-primary focus:border-primary" id="artisan-name" placeholder="e.g., Ramesh Kumar" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-lg font-medium" for="contact-email">Contact Email</label>
+<input class="form-input w-full bg-card-light dark:bg-card-dark border-border-light dark:border-border-dark rounded p-4 placeholder:text-foreground-light/50 dark:placeholder:text-foreground-dark/50 focus:ring-primary focus:border-primary" id="contact-email" placeholder="e.g., your.email@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-lg font-medium" for="location">Location</label>
+<input class="form-input w-full bg-card-light dark:bg-card-dark border-border-light dark:border-border-dark rounded p-4 placeholder:text-foreground-light/50 dark:placeholder:text-foreground-dark/50 focus:ring-primary focus:border-primary" id="location" placeholder="e.g., Rajasthan, India" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-lg font-medium" for="your-story">Your Story</label>
+<textarea class="form-textarea w-full bg-card-light dark:bg-card-dark border-border-light dark:border-border-dark rounded p-4 placeholder:text-foreground-light/50 dark:placeholder:text-foreground-dark/50 focus:ring-primary focus:border-primary" id="your-story" placeholder="Share your craft journey, inspiration, and what makes your work unique..." rows="6"></textarea>
+</div>
+<div class="space-y-6">
+<h3 class="text-2xl font-bold">Showcase Your Craft</h3>
+<div class="space-y-2">
+<label class="text-lg font-medium">Profile Picture</label>
+<div class="flex items-center justify-center w-full">
+<label class="flex flex-col items-center justify-center w-full h-48 border-2 border-border-light dark:border-border-dark border-dashed rounded-lg cursor-pointer bg-card-light/50 dark:bg-card-dark/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors" for="profile-picture">
+<div class="flex flex-col items-center justify-center pt-5 pb-6">
+<span class="material-symbols-outlined text-5xl text-foreground-light/60 dark:text-foreground-dark/60">cloud_upload</span>
+<p class="mb-2 text-lg font-semibold">Click to upload</p>
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70">Recommended: 400x400px, JPG, PNG</p>
+</div>
+<input class="hidden" id="profile-picture" type="file"/>
+</label>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-lg font-medium">Examples of Your Work</label>
+<div class="flex items-center justify-center w-full">
+<label class="flex flex-col items-center justify-center w-full h-48 border-2 border-border-light dark:border-border-dark border-dashed rounded-lg cursor-pointer bg-card-light/50 dark:bg-card-dark/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors" for="work-examples">
+<div class="flex flex-col items-center justify-center pt-5 pb-6">
+<span class="material-symbols-outlined text-5xl text-foreground-light/60 dark:text-foreground-dark/60">photo_library</span>
+<p class="mb-2 text-lg font-semibold">Click to upload</p>
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70">Showcase your best creations</p>
+</div>
+<input class="hidden" id="work-examples" multiple="" type="file"/>
+</label>
+</div>
+</div>
+</div>
+<div class="flex justify-end pt-6">
+<button onclick="window.location.href='list item.html'" 
+        class="w-full sm:w-auto bg-primary text-white font-bold text-lg py-4 px-10 rounded-full hover:bg-primary/90 transition-all transform hover:scale-105 shadow-lg" 
+        type="button">
+    Create Profile
+</button>
+
+</div>
+</form>
+</div>
+</main>
+<footer class="bg-card-light dark:bg-card-dark mt-16 border-t border-border-light dark:border-border-dark">
+<div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center text-foreground-light/70 dark:text-foreground-dark/70">
+<p>© 2024 Folk Easy. All rights reserved.</p>
+<p class="mt-2">Connecting artisans, celebrating craft.</p>
+</div>
+</footer>
+</div>
+
+</body></html>
